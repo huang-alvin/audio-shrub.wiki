@@ -9,6 +9,7 @@
 * Logged in users can upload their music (singles or full albums) for sale and streaming
 * Logged in users can delete their music
 * Logged in users can purchase songs and merchandise
+* Logged in users can search for new music 
 ## 3. Merch
 * Logged in users can post their merchandise for sale 
 * Logged in users can delete their merchandise
