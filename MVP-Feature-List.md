@@ -14,7 +14,7 @@
 * Logged in users can post their merchandise for sale 
 * Logged in users can delete their merchandise
 * Logged in users can edit their merchandise post
-## 4. Community (stretch goal)
+## 4. Community/Blogs (stretch goal)
 * Logged in users can post/delete blogs
 * Logged in users can favorite and comment on blogs
 ## 5. Follows (stretch goal)
