@@ -6,7 +6,7 @@
 * Users can't use specific features of the site without logging in such as: posting songs/merchandise, following, purchasing songs/merchandise
 ## 2. Hosting on Heroku
 ## 3. Songs
-* Logged in users can upload their music for sale and streaming
+* Logged in users can upload their music(singles or full albums) for sale and streaming
 * Logged in users can delete their music
 * Logged in users can purchase songs and merchandise
 ## 3. Merch
