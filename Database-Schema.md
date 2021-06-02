@@ -57,7 +57,6 @@
 ## ```Tags```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
-| id          | integer    | not null, primary key|
 |categoryId   | integer    | not null
 |musicPostId  | integer    | not null
 * joins Categories and Music_Posts ```Many-Many```
