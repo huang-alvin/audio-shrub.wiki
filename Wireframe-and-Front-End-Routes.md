@@ -29,5 +29,5 @@
 * POST   ```/blog/:blogId```
 
 # Comments
-* GET    /user/:userId/comments/:commentId
-* POST   /blog/:blogId
+* GET    ```/user/:userId/comments/:commentId```
+* POST   ```/blog/:blogId```
