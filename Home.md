@@ -6,4 +6,4 @@ Welcome to the audio-shrub wiki!
 
 [Back-End-Routes](https://github.com/huang-alvin/audio-shrub/wiki/Back-End-Routes)
 
-Wireframe and Front End Routes
+[Wireframe and Front End Routes](https://github.com/huang-alvin/audio-shrub/wiki/Wireframe-and-Front-End-Routes)
